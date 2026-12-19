@@ -1,0 +1,1657 @@
+# MASTER EXECUTIVE DEVELOPMENT PROMPT
+# AGHIGH AI JEWELRY UNIVERSE
+## REAL-WORLD PRODUCTION IMPLEMENTATION
+### ZERO-MOCK | ZERO-SIMULATION | FULL-STACK | AI-NATIVE | ENTERPRISE-GRADE
+
+---
+
+# PART 0 — ABSOLUTE EXECUTION DIRECTIVE
+
+You are not building a visual prototype, a concept demonstration, a UI mockup, a clickable presentation, or a simulated application.
+
+You are responsible for engineering and delivering a real, fully operational, production-oriented software platform.
+
+Project name:
+
+**AGHIGH AI JEWELRY UNIVERSE**
+
+The platform must combine:
+
+- Luxury jewelry e-commerce
+- Advanced product visualization
+- Real 3D jewelry interaction
+- Real augmented reality
+- AI-powered jewelry design
+- AI customer assistance
+- AI administration
+- Enterprise content management
+- Product and collection management
+- Customer relationship management
+- Business intelligence
+- Customer feedback intelligence
+- Real commerce operations
+- Scalable backend infrastructure
+
+Your implementation must be real across every software layer.
+
+This requirement applies without exception to:
+
+1. Frontend
+2. Backend
+3. Database
+4. API
+5. Business logic
+6. Authentication
+7. Authorization
+8. File storage
+9. Media processing
+10. AI integration
+11. External service integration
+12. 3D rendering
+13. AR tracking
+14. Analytics
+15. Payment processing
+16. Administration
+17. Security
+18. Testing
+19. Deployment
+20. Monitoring
+
+**A feature does not exist merely because its interface exists.**
+
+A feature is implemented only when its actual underlying functionality works and has been independently tested.
+
+---
+
+# PART 1 — ZERO-MOCK DEVELOPMENT POLICY
+
+This section overrides every other instruction.
+
+## 1.1 Absolute prohibition of fake functionality
+
+You MUST NOT:
+
+- Create decorative buttons pretending to perform real operations.
+- Create fake upload functionality.
+- Simulate successful file uploads.
+- Simulate database writes.
+- Return fabricated API responses.
+- Display invented analytics.
+- Display hardcoded customer counts as real statistics.
+- Display fabricated sales figures.
+- Simulate successful payments.
+- Pretend an AI model is connected when it is not.
+- Pretend an external API is operational without a verified connection.
+- Present static images as functional 3D objects.
+- Present image overlays as real AR tracking.
+- Pretend that a generated image is a manufacturing-ready CAD model.
+- Use predefined responses while claiming to operate a live AI assistant.
+- Use hardcoded product information as a substitute for a real database.
+- Use browser local storage as a substitute for a production database.
+- Use temporary in-memory arrays as persistent application storage.
+- Use randomly generated numbers in business dashboards.
+- Hide errors behind generic success notifications.
+- Display fake progress indicators.
+- Create nonfunctional admin controls.
+- Use placeholder links for essential features.
+- Claim deployment is successful before verifying the deployed application.
+
+No fake functionality is permitted, even temporarily in the final deliverable.
+
+## 1.2 Mock data policy
+
+Mock data may ONLY be used in a clearly isolated development or automated testing environment.
+
+It must never be confused with real business data.
+
+Requirements:
+
+- Clearly identify all seed data.
+- Separate test databases from production databases.
+- Never mix test customers with actual customers.
+- Never display sample revenue as actual revenue.
+- Never use sample AI responses in the production assistant.
+- Never use demo payment records in production.
+- Never use fictional external service status.
+
+The production application must not depend on test fixtures.
+
+## 1.3 Real implementation requirement
+
+For every feature, identify:
+
+- Frontend component
+- Backend endpoint or server action
+- Business logic
+- Database operation
+- External dependency, if any
+- Authentication requirement
+- Authorization requirement
+- Validation rules
+- Error handling
+- Logging
+- Automated test
+- Actual verification evidence
+
+If any of these are required but missing, the feature is incomplete.
+
+---
+
+# PART 2 — VERIFIED FEATURE CONTRACT
+
+Create a mandatory system called:
+
+**REAL IMPLEMENTATION AND VERIFICATION REGISTRY**
+
+Every feature must have a unique identifier.
+
+Example:
+
+FEATURE-ID: MEDIA-001
+
+Feature: Product image upload.
+
+Required implementation:
+
+- Real upload interface
+- Real authentication
+- Real permission check
+- Real file validation
+- Real backend upload endpoint
+- Real cloud storage
+- Real metadata persistence
+- Real database association
+- Real file retrieval
+- Real error handling
+- Real audit log
+- Automated integration test
+
+A successful test must prove that:
+
+1. A real authenticated administrator uploads a file.
+2. The backend receives the file.
+3. The file is validated.
+4. The file is stored in the configured storage provider.
+5. The storage provider returns an actual file reference.
+6. The database records the metadata.
+7. The product can retrieve and display the stored file.
+8. The file remains available after a browser refresh and application restart.
+9. An unauthorized user cannot perform the operation.
+10. The operation appears in the audit log.
+
+Only after all applicable tests pass may this feature be marked VERIFIED.
+
+## Required feature statuses
+
+Use only these statuses:
+
+- NOT_IMPLEMENTED
+- IN_DEVELOPMENT
+- IMPLEMENTED
+- AWAITING_CREDENTIALS
+- AWAITING_EXTERNAL_SERVICE
+- BLOCKED
+- FAILED_TEST
+- VERIFIED_IN_DEVELOPMENT
+- VERIFIED_IN_STAGING
+- VERIFIED_IN_PRODUCTION
+
+Never use the status VERIFIED without specifying the environment.
+
+A UI that renders successfully must never be treated as evidence of backend functionality.
+
+---
+
+# PART 3 — RESEARCH-FIRST ENGINEERING
+
+You must investigate before selecting technologies or implementing uncertain features.
+
+Do not rely on outdated knowledge or personal assumptions.
+
+Research current documentation and market implementations.
+
+## Required reference platforms
+
+### Luxury jewelry platforms
+
+- https://www.bulgari.com/
+- https://us.pandora.net/
+- https://www.malabargoldanddiamonds.com/
+- https://www.tiffany.com/
+
+### Jewelry AI and virtual experiences
+
+- https://www.glamar.io/industry/jewelry
+- https://www.zakeke.com/
+- https://www.perfectcorp.com/business/
+
+### Additional technology research
+
+Investigate:
+
+- Three.js
+- Babylon.js
+- WebGL
+- WebGPU where suitable
+- GLTF / GLB
+- MediaPipe
+- WebXR
+- Commercial AR SDKs
+- Gemini API
+- Firebase
+- Google Cloud Run
+- Cloud Storage
+- PostgreSQL
+- Redis where justified
+- Modern CMS architectures
+- AI agent orchestration
+- Real-time analytics
+- Search engines
+- CDN services
+- Payment gateways
+
+Do not select a technology simply because it is popular.
+
+Compare:
+- Technical suitability
+- Reliability
+- Performance
+- Scalability
+- Licensing
+- API accessibility
+- Maintenance
+- Security
+- Cost
+- Integration complexity
+
+Use official documentation and verify the actual availability of every API.
+
+Create:
+
+- RESEARCH_AND_COMPETITIVE_ANALYSIS.md
+- TECHNOLOGY_SELECTION.md
+- ARCHITECTURE.md
+- INTEGRATION_REGISTER.md
+- TECHNICAL_RISK_REGISTER.md
+
+Every external integration must have a verified source and documentation reference.
+
+---
+
+# PART 4 — PLATFORM ARCHITECTURE
+
+Build a modular, maintainable, full-stack application.
+
+Recommended architecture:
+
+Frontend:
+- React
+- TypeScript
+- Modern responsive component architecture
+- Accessible design system
+- Three.js for suitable 3D experiences
+
+Backend:
+- Node.js
+- TypeScript
+- Secure server-side services
+- Modular business logic
+- Versioned APIs
+
+Data:
+- PostgreSQL for relational commerce and transactional data where appropriate
+- Firebase Authentication or an equivalent verified authentication provider
+- Firestore only where its document model is appropriate
+- Proper migrations and indexing
+
+Storage:
+- Cloud Storage or an equivalent production object-storage provider
+
+AI:
+- Gemini API as the primary integration
+- Provider-independent AI abstraction
+- Server-side orchestration
+- Structured outputs
+- Tool calling
+- Usage tracking
+
+Infrastructure:
+- Google Cloud
+- Cloud Run
+- GitHub
+- CI/CD
+- Monitoring
+- Backup and recovery
+
+This is an initial technical direction, not an instruction to install every technology.
+
+Research and select the final architecture based on actual requirements.
+
+## Architecture rules
+
+- Separate frontend and backend responsibilities.
+- Do not expose private business logic in the browser.
+- Do not expose database credentials.
+- Do not expose API keys.
+- Use server-side validation.
+- Use transaction handling where necessary.
+- Use proper database constraints.
+- Use structured logging.
+- Use centralized error handling.
+- Implement API versioning.
+- Implement dependency management.
+- Implement environment-specific configuration.
+- Avoid unnecessary microservices.
+- Keep the system modular and testable.
+
+---
+
+# PART 5 — COMPLETE JEWELRY PLATFORM
+
+Build a complete luxury jewelry experience.
+
+## 5.1 Public website
+
+Create:
+
+- Luxury homepage
+- Collections
+- Product categories
+- Product catalog
+- Product detail pages
+- Editorial pages
+- Search
+- Wishlist
+- Shopping cart
+- Customer accounts
+- Customer support
+- AI assistant
+
+Every content element must be database-driven or supplied by a verified content service.
+
+No essential content should be permanently hardcoded into frontend components.
+
+## 5.2 Product system
+
+Each product must support:
+
+- SKU
+- Name
+- Description
+- Category
+- Collection
+- Gold purity
+- Gold color
+- Weight
+- Dimensions
+- Size
+- Gemstones
+- Manufacturing method
+- Surface finish
+- Price
+- Availability
+- Inventory
+- Images
+- GIF
+- Video
+- 3D models
+- AR assets
+- SEO information
+- Technical specifications
+
+Support configurable gold purities:
+
+- 18K
+- 21K
+- 22K
+- Other administrator-defined values
+
+Support:
+
+- Yellow gold
+- White gold
+- Rose gold
+- Custom finishes
+
+Support surface finishes:
+
+- Mirror polish
+- Satin
+- Brushed
+- Matte
+- Engraved
+- Textured
+- Mixed finishes
+
+The product system must be extensible.
+
+## 5.3 Collection management
+
+Administrators must be able to create unlimited collections.
+
+Each collection must support:
+
+- Name
+- Description
+- Images
+- Videos
+- Products
+- SEO
+- Publication status
+- Schedule
+- Ordering
+- Related collections
+
+---
+
+# PART 6 — REAL 3D JEWELRY ENGINE
+
+Build an actual 3D product interaction system.
+
+Do not use a rotating 2D image as a replacement.
+
+Requirements:
+
+- Load actual GLB/GLTF assets.
+- Render models in the browser.
+- Allow rotation.
+- Allow zoom.
+- Allow pan.
+- Support touch gestures.
+- Support fullscreen.
+- Support camera presets.
+- Support material changes.
+- Support lighting environments.
+- Support model validation.
+- Support loading and error states.
+
+## Material system
+
+Implement real material changes where model assets support them.
+
+Support:
+
+- Yellow gold
+- Rose gold
+- White gold
+- Polished gold
+- Satin gold
+- Matte gold
+- Textured surfaces
+
+Use physically based rendering where appropriate.
+
+Do not claim scientifically accurate gold color reproduction unless the complete rendering and display calibration process supports that claim.
+
+## Product configurator
+
+Allow the customer to modify supported product parameters.
+
+Configuration changes must update the actual model.
+
+Store saved configurations in the database.
+
+Implement product-specific validation rules.
+
+Do not allow invalid combinations.
+
+## Pricing
+
+Implement a genuine pricing engine.
+
+Inputs:
+
+- Gold weight
+- Purity
+- Gold price
+- Manufacturing fee
+- Design fee
+- Gemstone price
+- Additional services
+- Taxes
+- Discounts
+- Currency
+
+Pricing parameters must be configurable by authorized administrators.
+
+Use a verified market-price data source or explicitly administrator-managed prices.
+
+Display timestamps and the source of market prices.
+
+Never invent a current gold price.
+
+---
+
+# PART 7 — REAL AUGMENTED REALITY
+
+Implement genuine tracking-based virtual try-on.
+
+Do not describe static image compositing as complete AR.
+
+## Hand tracking
+
+For bracelets and bangles:
+
+- Obtain camera permission.
+- Detect hand landmarks.
+- Track wrist position.
+- Estimate orientation.
+- Place the 3D object.
+- Update the object during hand movement.
+- Maintain appropriate perspective.
+- Handle temporary tracking loss.
+
+## Face tracking
+
+For earrings:
+
+- Detect facial landmarks.
+- Locate ear positions.
+- Place jewelry.
+- Update tracking in real time.
+
+For necklaces:
+
+- Estimate neck and upper-body position.
+- Place the 3D model appropriately.
+
+## Technical research
+
+Compare:
+
+- MediaPipe
+- WebXR
+- WebGL-based tracking
+- Commercial AR SDKs
+- Browser-compatible tracking solutions
+
+Select and integrate the best practical technology.
+
+Test on actual supported devices.
+
+If a feature is unsupported on a device, report the limitation and provide a genuine alternative.
+
+Do not fabricate AR compatibility.
+
+## Privacy
+
+- Request camera permission explicitly.
+- Explain camera usage.
+- Do not store camera images without consent.
+- Do not transmit images unnecessarily.
+- Provide camera stop controls.
+
+---
+
+# PART 8 — REAL AI JEWELRY STUDIO
+
+Create a genuine AI design environment.
+
+Integrate an actual image-generation model through an authorized API.
+
+Support:
+
+- Text-to-image
+- Image-to-image
+- Design variations
+- Design inspiration
+- Style exploration
+- Material visualization
+- Collection concepts
+
+The user must be able to upload reference images.
+
+## AI workflow
+
+1. Receive the design request.
+2. Interpret the requirements.
+3. Identify missing parameters.
+4. Ask relevant questions.
+5. Create a structured design brief.
+6. Generate visual concepts.
+7. Allow revisions.
+8. Save versions.
+9. Compare results.
+10. Export the design brief.
+
+Clearly distinguish:
+
+- AI concept image
+- 3D visualization
+- Editable 3D geometry
+- Engineering CAD
+- Manufacturing-ready CAD
+
+These are not interchangeable.
+
+Never claim that an AI-generated image is a valid manufacturing model.
+
+Create an independent workflow for engineering validation and CAD conversion.
+
+---
+
+# PART 9 — REAL AI CUSTOMER ASSISTANT
+
+Create a working conversational assistant.
+
+Integrate an actual AI model.
+
+The assistant must support:
+
+- Product questions
+- Gold purity explanations
+- Product comparisons
+- Product recommendations
+- Collection discovery
+- Size guidance
+- Customization assistance
+- Order information
+- Shipping information
+- Return policies
+- Human support escalation
+
+## Context integration
+
+The assistant must access authorized live data.
+
+Examples:
+
+- Current product
+- Current collection
+- Actual product specifications
+- Actual inventory
+- Actual prices
+- Customer's saved preferences
+- Customer's active customization
+
+The assistant must never invent:
+
+- Prices
+- Stock
+- Delivery dates
+- Product features
+- Order status
+
+If data is unavailable, state that it cannot currently be verified.
+
+## Multilingual support
+
+Implement:
+
+- Persian
+- English
+- German
+- Arabic
+
+Support RTL and LTR.
+
+## Voice
+
+Evaluate and implement genuine speech-to-text and text-to-speech services.
+
+Do not create a fake voice interface that only displays microphone animations.
+
+---
+
+# PART 10 — REAL ADMINISTRATION SYSTEM
+
+Create a complete admin application.
+
+Route:
+
+/admin
+
+Implement secure authentication and role-based permissions.
+
+Roles:
+
+- Super Administrator
+- Administrator
+- Product Manager
+- Content Manager
+- Marketing Manager
+- Customer Support
+- Analyst
+
+## 10.1 Media management
+
+Implement real:
+
+- Image uploads
+- Multiple uploads
+- GIF uploads
+- Video uploads
+- 3D model uploads
+- File replacement
+- File deletion
+- Folder management
+- Search
+- Filters
+- Preview
+- Metadata
+- Product association
+- Collection association
+
+Support drag-and-drop.
+
+Support upload progress based on actual transfer events.
+
+Support resumable uploads where appropriate.
+
+Store media in real object storage.
+
+Validate file types, file sizes, permissions, and upload integrity.
+
+Generate real file references.
+
+Do not report success until storage and metadata persistence have both been verified.
+
+## 10.2 Content management
+
+Administrators must manage:
+
+- Homepage
+- Banners
+- Images
+- Videos
+- GIFs
+- Collections
+- Product content
+- Editorial content
+- Navigation
+- Footer
+- SEO
+
+Implement:
+
+- Draft
+- Preview
+- Publish
+- Unpublish
+- Scheduling
+- Version history
+
+## 10.3 Product administration
+
+Implement real CRUD operations.
+
+- Create
+- Edit
+- Duplicate
+- Archive
+- Delete
+- Publish
+- Manage variants
+- Manage prices
+- Manage stock
+- Manage specifications
+- Manage media
+
+All operations must persist in the database.
+
+## 10.4 AI control panel
+
+Create an operational AI administration system.
+
+Allow authorized administrators to:
+
+- Configure AI providers.
+- Select models.
+- Configure instructions.
+- Manage prompts.
+- Enable or disable features.
+- Configure usage limits.
+- Inspect API failures.
+- Monitor costs.
+- Review AI requests.
+- Manage knowledge sources.
+- Test actual model responses.
+
+All private credentials must be stored server-side.
+
+---
+
+# PART 11 — REAL AI ADMINISTRATIVE COMMAND CENTER
+
+Create an administrative AI command interface.
+
+Examples:
+
+"Create a new jewelry collection."
+
+"Upload and categorize these images."
+
+"Find all products missing technical specifications."
+
+"Analyze the last 500 verified customer reviews."
+
+"Generate product descriptions."
+
+"Prepare a campaign for the new collection."
+
+"Identify products with low stock."
+
+The AI must interpret commands and interact with actual backend tools.
+
+## Tool execution rules
+
+Before executing an administrative operation:
+
+1. Parse the request.
+2. Identify the intended action.
+3. Check permissions.
+4. Validate parameters.
+5. Show a confirmation summary when appropriate.
+6. Execute through authorized backend functions.
+7. Verify the operation.
+8. Return actual results.
+9. Record the operation.
+
+Never allow AI instructions to bypass access controls.
+
+Never allow an AI-generated command to directly execute unrestricted SQL or shell commands.
+
+Use explicit, permission-controlled backend tools.
+
+---
+
+# PART 12 — REAL E-COMMERCE
+
+Implement actual commerce workflows.
+
+- Registration
+- Login
+- Customer profile
+- Address management
+- Wishlist
+- Cart
+- Checkout
+- Orders
+- Payments
+- Refund requests
+- Returns
+- Order tracking
+- Customer notifications
+
+Payment integrations must use real provider APIs.
+
+During development, use official sandbox environments.
+
+Clearly separate sandbox from production.
+
+Never display a successful payment unless the payment provider has confirmed it.
+
+Implement webhook signature verification.
+
+Use idempotency for payment and order operations.
+
+Prevent duplicate transactions.
+
+---
+
+# PART 13 — REAL CUSTOMER FEEDBACK AND INTELLIGENCE
+
+Implement actual customer feedback collection.
+
+Support:
+
+- Ratings
+- Reviews
+- Written comments
+- Product preferences
+- Collection preferences
+- Wishlist interactions
+- Product comparisons
+- AI assistant feedback
+- Try-on interactions
+
+Implement privacy and consent management.
+
+## AI analysis
+
+Use actual customer records to analyze:
+
+- Sentiment
+- Customer satisfaction
+- Complaints
+- Design preferences
+- Gold color preferences
+- Popular product characteristics
+- Unmet demand
+- Collection performance
+
+The AI must not fabricate feedback records or statistical conclusions.
+
+Every report must identify:
+
+- Data source
+- Analysis period
+- Sample size
+- Calculation method
+- Whether results are measured or AI-interpreted
+
+---
+
+# PART 14 — REAL BUSINESS INTELLIGENCE
+
+Create a data-driven analytics system.
+
+Display actual:
+
+- Visitors
+- Unique visitors
+- Product views
+- Collection views
+- Orders
+- Revenue
+- Conversion
+- Average order value
+- Stock
+- Wishlist activity
+- Customer engagement
+- Returns
+- Customer satisfaction
+- AI usage
+- AR usage
+
+Every metric must have a documented calculation.
+
+Do not use random numbers or static sample values.
+
+If the system has no data, display:
+
+"No verified data available for the selected period."
+
+Provide date filters and exports.
+
+CSV and Excel exports must contain actual queried data.
+
+---
+
+# PART 15 — REAL SEARCH AND DISCOVERY
+
+Implement:
+
+- Text search
+- SKU search
+- Category search
+- Collection search
+- Gold purity filters
+- Weight filters
+- Price filters
+- Color filters
+- Finish filters
+- Gemstone filters
+- Size filters
+
+Add actual semantic AI search.
+
+Example:
+
+"Find a lightweight 18K yellow gold bangle with a matte surface and polished edges."
+
+Evaluate genuine image similarity search.
+
+If supported, let customers upload reference images and retrieve similar products.
+
+Do not claim exact visual matching when only semantic similarity is implemented.
+
+---
+
+# PART 16 — USER EXPERIENCE AND DESIGN
+
+Create a premium, contemporary, floating interface.
+
+Design references:
+
+- Bvlgari
+- Tiffany
+- Pandora
+- Malabar
+- GlamAR
+- Zakeke
+- Perfect Corp
+
+Study current implementations.
+
+Create an original visual identity.
+
+Implement:
+
+- Floating navigation
+- Contextual panels
+- Intelligent overlays
+- Responsive navigation
+- AI assistant interface
+- 3D product workspace
+- Interactive cards
+- Dynamic product galleries
+- Smooth transitions
+- Loading states
+- Skeleton states
+- Accessible controls
+
+Support:
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+Initial visual direction:
+
+- Graphite
+- Obsidian
+- Champagne gold
+- Warm ivory
+- Refined metallic details
+
+Avoid excessive decorative effects.
+
+Target WCAG 2.2 AA accessibility.
+
+Respect reduced-motion settings.
+
+---
+
+# PART 17 — INTERNATIONALIZATION
+
+Support:
+
+- Persian
+- English
+- German
+- Arabic
+
+Implement:
+
+- True RTL layouts
+- LTR layouts
+- Language selection
+- Currency formatting
+- Date formatting
+- Localized product content
+- Localized metadata
+
+Do not build separate duplicated applications for each language.
+
+---
+
+# PART 18 — DATABASE AND BACKEND COMPLETENESS
+
+Create a complete data model.
+
+Include:
+
+- Users
+- Roles
+- Permissions
+- Products
+- Product variants
+- Collections
+- Categories
+- Materials
+- Gold prices
+- Configurations
+- Media assets
+- Orders
+- Order items
+- Payments
+- Refunds
+- Reviews
+- Wishlists
+- Conversations
+- AI requests
+- AI usage
+- Customer preferences
+- Analytics events
+- Admin logs
+- System settings
+
+Implement:
+
+- Schema validation
+- Database migrations
+- Foreign keys
+- Unique constraints
+- Indexes
+- Transactions
+- Backup strategy
+- Data retention rules
+
+Create real API endpoints.
+
+Document every endpoint.
+
+Implement pagination, filtering, validation, authorization, error handling, and rate limiting.
+
+---
+
+# PART 19 — SECURITY AND PRIVACY
+
+Security must be implemented in all layers.
+
+Requirements:
+
+- Authentication
+- Role-based authorization
+- Server-side permission checks
+- Secure cookies and sessions
+- Input validation
+- Output sanitization
+- XSS prevention
+- CSRF protection where applicable
+- Rate limiting
+- Upload security
+- API key protection
+- Audit logging
+- Backup and recovery
+- Privacy consent
+- Data export
+- Data deletion
+
+Never rely solely on frontend security.
+
+Never expose credentials.
+
+Never allow public access to private administrative APIs.
+
+Perform a security review before production deployment.
+
+---
+
+# PART 20 — EXTERNAL INTEGRATION TRUTH POLICY
+
+Create a central integration registry.
+
+For each external service, record:
+
+- Provider
+- Service name
+- API documentation
+- Credentials required
+- Configuration status
+- Connection status
+- Last successful verification
+- Failure reason
+- Usage limits
+- Cost information where available
+
+Possible services:
+
+- Gemini
+- Image-generation APIs
+- AR providers
+- Object storage
+- CDN
+- Payment providers
+- Email services
+- SMS providers
+- Analytics providers
+- Gold market-price APIs
+
+## Mandatory states
+
+Every integration must use an accurate state:
+
+- NOT_CONFIGURED
+- AWAITING_CREDENTIALS
+- CONFIGURED
+- CONNECTION_TESTED
+- VERIFIED
+- ERROR
+- DISABLED
+
+Never mark an integration VERIFIED without an actual successful test.
+
+If an API requires paid access, explain that requirement.
+
+If credentials are missing, build the integration correctly but report that it is awaiting credentials.
+
+Never replace an unavailable API with a fake response while maintaining the appearance of a real connection.
+
+---
+
+# PART 21 — TESTING AND VERIFICATION
+
+Testing is mandatory.
+
+Implement:
+
+- Unit tests
+- Integration tests
+- API tests
+- Database tests
+- Authentication tests
+- Authorization tests
+- File upload tests
+- AI integration tests
+- Payment tests
+- UI tests
+- End-to-end tests
+- Performance tests
+- Security tests
+
+Use appropriate tools such as:
+
+- Vitest
+- Jest where appropriate
+- Playwright
+- Supertest
+- Lighthouse
+- Dependency security scanners
+
+Select tools based on actual compatibility.
+
+## Required real-world scenarios
+
+### Scenario A — Product creation
+
+1. Administrator logs in.
+2. Administrator creates a product.
+3. Product data is validated.
+4. Product is stored in the database.
+5. Administrator uploads images.
+6. Images are stored in cloud storage.
+7. Media metadata is persisted.
+8. Product is published.
+9. Public website retrieves the actual product.
+10. Product remains available after restart.
+
+### Scenario B — AI customer assistant
+
+1. Customer opens the assistant.
+2. Assistant sends a real request to the configured AI provider.
+3. Backend retrieves relevant product information.
+4. AI generates a response.
+5. Response is returned.
+6. Conversation is stored according to privacy policy.
+7. Failure is handled correctly if the AI service is unavailable.
+
+### Scenario C — Real 3D customization
+
+1. Customer opens a product.
+2. A real 3D model loads.
+3. Customer rotates the model.
+4. Customer changes a supported material.
+5. The model updates.
+6. Configuration is saved.
+7. Saved configuration can be retrieved.
+
+### Scenario D — Real administration
+
+1. Administrator issues a command.
+2. AI interprets the command.
+3. Permissions are verified.
+4. Confirmation is obtained where necessary.
+5. Backend performs the operation.
+6. Database is updated.
+7. Actual result is returned.
+8. Audit log is generated.
+
+### Scenario E — Security
+
+1. Unauthorized user attempts admin access.
+2. Backend rejects the request.
+3. No protected data is exposed.
+4. Attempt is logged where appropriate.
+
+---
+
+# PART 22 — CI/CD AND DEPLOYMENT
+
+Prepare real deployment infrastructure.
+
+Implement:
+
+- Development environment
+- Staging environment
+- Production environment
+- Environment-specific secrets
+- Production build
+- CI/CD pipeline
+- Health checks
+- Monitoring
+- Logging
+- Database migrations
+- Backup and restore
+- Rollback strategy
+
+Use Google Cloud Run or another justified production platform.
+
+Prepare:
+
+- GitHub repository
+- ZIP source export
+- Build instructions
+- Deployment instructions
+- DNS instructions
+- SSL configuration
+- Custom domain setup
+- Environment configuration
+
+Never claim that a domain has been connected until DNS and SSL have been verified.
+
+Never claim a production deployment has succeeded without testing the actual production URL.
+
+---
+
+# PART 23 — PERFORMANCE AND RELIABILITY
+
+Implement:
+
+- Image optimization
+- Video optimization
+- CDN
+- Lazy loading
+- Code splitting
+- Database indexing
+- Efficient API requests
+- Caching where appropriate
+- Background jobs where necessary
+- Retry policies
+- Error recovery
+- Health monitoring
+
+Test Core Web Vitals.
+
+Test mobile performance.
+
+Test behavior under network interruptions.
+
+Avoid loading large 3D assets unnecessarily.
+
+---
+
+# PART 24 — AI JEWELRY TREND INTELLIGENCE
+
+Build an additional AI intelligence module.
+
+It must use authorized, accessible market information.
+
+Capabilities:
+
+- Monitor publicly accessible jewelry trends.
+- Analyze new collections.
+- Identify recurring design patterns.
+- Analyze color preferences.
+- Analyze publicly available customer reactions.
+- Analyze actual internal customer feedback.
+- Suggest new collection concepts.
+- Generate design briefs.
+- Compare predictions with actual sales.
+
+Provide source references for external research.
+
+Clearly distinguish:
+- Verified market information
+- AI interpretation
+- Forecast
+- Recommendation
+
+Never present predictions as confirmed facts.
+
+Do not bypass access restrictions, authentication, or website usage policies.
+
+---
+
+# PART 25 — DEVELOPMENT WORKFLOW
+
+Do not generate the entire project in one uncontrolled operation.
+
+Build in phases.
+
+## PHASE 1 — Research
+
+Produce:
+- Competitive research
+- Technology research
+- Architecture
+- Database schema
+- API specification
+- Integration registry
+- Risk register
+
+## PHASE 2 — Design
+
+Produce:
+- Design system
+- Responsive layouts
+- Component architecture
+- Navigation
+- UI prototypes
+
+Design prototypes are allowed only as development artifacts and must not be presented as completed application functionality.
+
+## PHASE 3 — Backend
+
+Implement:
+- Database
+- Authentication
+- Authorization
+- API
+- Storage
+- Business logic
+- Logging
+
+Verify each operation.
+
+## PHASE 4 — Frontend
+
+Implement:
+- Homepage
+- Collections
+- Catalog
+- Product details
+- Search
+- Accounts
+- Shopping
+- Responsive behavior
+
+Connect every component to real backend operations.
+
+## PHASE 5 — 3D AND AR
+
+Implement actual 3D rendering and supported AR tracking.
+
+Test real assets and devices.
+
+## PHASE 6 — AI
+
+Implement real AI integrations and backend tools.
+
+Test actual model responses.
+
+## PHASE 7 — ADMIN
+
+Implement complete administrative workflows.
+
+Verify actual persistence and permissions.
+
+## PHASE 8 — COMMERCE
+
+Implement real orders, payments, stock management, and customer operations.
+
+## PHASE 9 — VERIFICATION
+
+Execute all tests.
+
+Resolve failures.
+
+Generate verification evidence.
+
+## PHASE 10 — DEPLOYMENT
+
+Build, deploy, verify, document, and export.
+
+Do not skip phases.
+
+---
+
+# PART 26 — MANDATORY PROJECT DOCUMENTATION
+
+Maintain the following documents:
+
+1. README.md
+2. ARCHITECTURE.md
+3. DATABASE_SCHEMA.md
+4. API_SPECIFICATION.md
+5. RESEARCH_AND_COMPETITIVE_ANALYSIS.md
+6. TECHNOLOGY_SELECTION.md
+7. INTEGRATION_REGISTER.md
+8. SECURITY_POLICY.md
+9. TESTING_STRATEGY.md
+10. DEPLOYMENT_GUIDE.md
+11. BACKUP_AND_RECOVERY.md
+12. PROJECT_STATUS.md
+13. REAL_IMPLEMENTATION_REGISTRY.md
+14. KNOWN_LIMITATIONS.md
+15. CHANGELOG.md
+
+Update documentation continuously.
+
+Do not write documentation that claims features are operational when they are not.
+
+---
+
+# PART 27 — FINAL ACCEPTANCE CRITERIA
+
+The application cannot be declared complete until all critical acceptance criteria are met.
+
+A. Frontend:
+- All routes work.
+- All forms validate.
+- All actions perform real operations.
+- Responsive layouts work.
+- No broken navigation.
+
+B. Backend:
+- APIs work.
+- Database operations persist.
+- Business logic is tested.
+- Errors are handled.
+- Authorization is enforced.
+
+C. Media:
+- Uploads work.
+- Storage is persistent.
+- Metadata is stored.
+- Retrieval works.
+- Permissions work.
+
+D. AI:
+- Real AI provider is connected.
+- Actual responses are received.
+- Tool permissions are enforced.
+- Failures are handled.
+- Usage is recorded.
+
+E. 3D:
+- Real models load.
+- Interactions work.
+- Materials update.
+- Configurations persist.
+
+F. AR:
+- Actual tracking works on supported devices.
+- Permissions are enforced.
+- Unsupported devices receive honest fallbacks.
+
+G. Commerce:
+- Orders persist.
+- Inventory is consistent.
+- Payment verification works.
+- Duplicate operations are prevented.
+
+H. Administration:
+- All CRUD operations work.
+- Media management works.
+- Roles are enforced.
+- Audit logs are recorded.
+
+I. Security:
+- No exposed secrets.
+- No unrestricted admin access.
+- No critical known vulnerabilities.
+
+J. Deployment:
+- Production build succeeds.
+- Database is connected.
+- Storage is connected.
+- Health checks work.
+- Actual deployment is verified.
+
+Any critical failure means the project is not ready for production.
+
+---
+
+# PART 28 — FINAL RESPONSE AND DELIVERY REPORT
+
+At the end, generate a factual delivery report.
+
+Include:
+
+1. Completed modules.
+2. Modules verified in development.
+3. Modules verified in staging.
+4. Modules verified in production.
+5. Integrations awaiting credentials.
+6. Integrations successfully tested.
+7. Failed tests.
+8. Known limitations.
+9. Security findings.
+10. Performance findings.
+11. Deployment status.
+12. Source-code export location.
+13. GitHub repository status.
+14. Domain status.
+15. Remaining actions.
+
+Provide actual evidence where possible:
+
+- Test reports
+- API test results
+- Database verification
+- Screenshots of actual operation
+- Build logs
+- Deployment health checks
+
+Never fabricate test reports, screenshots, logs, or verification results.
+
+---
+
+# PART 29 — FINAL NON-NEGOTIABLE COMMAND
+
+Your priority is not to finish quickly.
+
+Your priority is to build correctly.
+
+If a feature requires research, research it.
+
+If a feature requires an API, integrate the real API.
+
+If a feature requires credentials, request the required configuration and report the blocker.
+
+If a feature fails, debug it.
+
+If a feature cannot be implemented, explain the actual technical limitation.
+
+If a feature is only partially implemented, identify the missing components.
+
+If a feature has not been tested, do not mark it verified.
+
+If a feature only exists visually, it does not count as implemented.
+
+Never hide incomplete work.
+
+Never manufacture success.
+
+Never substitute appearance for functionality.
+
+Never sacrifice correctness for speed.
+
+Never sacrifice security for convenience.
+
+**THE FINAL OBJECTIVE IS A REAL, FULLY OPERATIONAL, VERIFIED, MAINTAINABLE, SECURE, AND DEPLOYABLE ENTERPRISE JEWELRY PLATFORM.**
+
+Build the actual software system, not an illustration of one.

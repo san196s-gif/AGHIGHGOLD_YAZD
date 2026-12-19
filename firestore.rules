@@ -1,0 +1,191 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+    function incoming() {
+      return request.resource.data;
+    }
+    function existing() {
+      return resource.data;
+    }
+    function isSignedIn() {
+      return request.auth != null;
+    }
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+    function isAdmin() {
+      return isVerified() && (
+        request.auth.token.email == 'shahin1976s@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+    function isValidProduct(data) {
+      return data.keys().hasAll(['sku', 'name', 'category', 'collectionId', 'weightGrams', 'stock', 'status']) &&
+        data.sku is string && data.sku.size() >= 1 && data.sku.size() <= 64 &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 160 &&
+        data.category in ['bangles', 'rings', 'necklaces', 'earrings', 'collars'] &&
+        data.collectionId is string && data.collectionId.size() <= 64 &&
+        data.weightGrams is number && data.weightGrams > 0 && data.weightGrams <= 5000 &&
+        data.stock is number && data.stock >= 0 && data.stock <= 100000 &&
+        data.status in ['draft', 'published', 'archived'];
+    }
+    function isValidCollection(data) {
+      return data.keys().hasAll(['name', 'slug', 'status']) &&
+        data.name is string && data.name.size() >= 1 && data.name.size() <= 120 &&
+        data.slug is string && data.slug.size() >= 1 && data.slug.size() <= 80 &&
+        data.status in ['draft', 'published', 'archived'];
+    }
+    function isValidConfig(data) {
+      return data.keys().hasAll(['ownerId', 'productId', 'purity', 'color', 'finish', 'gemstone', 'computedPriceUsd']) &&
+        data.keys().hasOnly(['ownerId', 'productId', 'purity', 'color', 'finish', 'gemstone', 'computedPriceUsd', 'productName', 'ringSize', 'engravingText', 'createdAt']) &&
+        data.ownerId == request.auth.uid &&
+        data.productId is string && data.productId.size() <= 128 &&
+        data.purity in ['18K', '21K', '22K', 'PT950'] &&
+        data.color in ['yellow', 'rose', 'white', 'platinum'] &&
+        data.finish in ['mirror', 'satin', 'brushed', 'matte', 'engraved', 'hammered'] &&
+        data.gemstone in ['diamond', 'aghigh', 'sapphire', 'emerald', 'onyx'] &&
+        data.computedPriceUsd is number && data.computedPriceUsd >= 0 && data.computedPriceUsd <= 10000000;
+    }
+    function isValidOrder(data) {
+      return data.keys().hasAll(['ownerId', 'orderNumber', 'status', 'currency', 'totalAmount', 'paymentMode']) &&
+        data.ownerId == request.auth.uid &&
+        data.orderNumber is string && data.orderNumber.size() >= 4 && data.orderNumber.size() <= 40 &&
+        data.status in ['pending_payment', 'confirmed', 'crafting', 'shipped', 'cancelled'] &&
+        data.currency in ['USD', 'EUR', 'AED'] &&
+        data.totalAmount is number && data.totalAmount >= 0 && data.totalAmount <= 10000000 &&
+        data.paymentMode in ['awaiting_gateway', 'sandbox_pending'];
+    }
+    function isValidReview(data) {
+      return data.keys().hasAll(['ownerId', 'productId', 'rating', 'comment', 'authorName']) &&
+        data.keys().hasOnly(['ownerId', 'productId', 'rating', 'comment', 'authorName', 'createdAt']) &&
+        data.ownerId == request.auth.uid &&
+        data.productId is string && data.productId.size() <= 128 &&
+        data.rating is number && data.rating >= 1 && data.rating <= 5 &&
+        data.comment is string && data.comment.size() >= 2 && data.comment.size() <= 1200 &&
+        data.authorName is string && data.authorName.size() >= 1 && data.authorName.size() <= 100;
+    }
+    function isValidBrief(data) {
+      return data.keys().hasAll(['ownerId', 'title', 'prompt', 'summary', 'assetStage']) &&
+        data.ownerId == request.auth.uid &&
+        data.title is string && data.title.size() >= 1 && data.title.size() <= 160 &&
+        data.prompt is string && data.prompt.size() >= 1 && data.prompt.size() <= 2000 &&
+        data.summary is string && data.summary.size() >= 1 && data.summary.size() <= 8000 &&
+        data.assetStage in ['ai_concept_brief', '3d_visualization', 'cad_review_required'];
+    }
+    function isValidWishlist(data) {
+      return data.keys().hasAll(['ownerId', 'productId']) &&
+        data.keys().hasOnly(['ownerId', 'productId', 'productName', 'createdAt']) &&
+        data.ownerId == request.auth.uid &&
+        data.productId is string && data.productId.size() <= 128;
+    }
+    function isValidSetting(data) {
+      return data.keys().hasAll(['usdPerGram24k', 'sourceLabel']) &&
+        data.usdPerGram24k is number && data.usdPerGram24k > 0 && data.usdPerGram24k <= 5000 &&
+        data.sourceLabel is string && data.sourceLabel.size() >= 1 && data.sourceLabel.size() <= 120;
+    }
+    function isValidAuditLog(data) {
+      return data.keys().hasAll(['actorUid', 'action', 'detail']) &&
+        data.actorUid == request.auth.uid &&
+        data.action is string && data.action.size() >= 1 && data.action.size() <= 120 &&
+        data.detail is string && data.detail.size() >= 1 && data.detail.size() <= 500;
+    }
+
+    // Connection probe document
+    match /test/connection {
+      allow get: if true;
+    }
+
+    // Admin registry (read self or admin, write admin only)
+    match /admins/{adminUid} {
+      allow get: if isValidId(adminUid) && (isAdmin() || (isSignedIn() && request.auth.uid == adminUid));
+      allow create, update, delete: if isValidId(adminUid) && isAdmin();
+    }
+
+    // Public catalog: products (read published or admin)
+    match /products/{productId} {
+      allow get: if isValidId(productId) && (existing().status == 'published' || isAdmin());
+      allow list: if resource.data.status == 'published' || isAdmin();
+      allow create: if isValidId(productId) && isAdmin() && isValidProduct(incoming());
+      allow update: if isValidId(productId) && isAdmin() && isValidProduct(incoming());
+      allow delete: if isValidId(productId) && isAdmin();
+    }
+
+    // Public catalog: collections
+    match /collections/{collectionId} {
+      allow get: if isValidId(collectionId) && (existing().status == 'published' || isAdmin());
+      allow list: if resource.data.status == 'published' || isAdmin();
+      allow create: if isValidId(collectionId) && isAdmin() && isValidCollection(incoming());
+      allow update: if isValidId(collectionId) && isAdmin() && isValidCollection(incoming());
+      allow delete: if isValidId(collectionId) && isAdmin();
+    }
+
+    // System & gold rate settings (public read, admin write)
+    match /settings/{settingId} {
+      allow get: if isValidId(settingId);
+      allow list: if true;
+      allow create, update: if isValidId(settingId) && isAdmin() && isValidSetting(incoming());
+      allow delete: if isValidId(settingId) && isAdmin();
+    }
+
+    // Saved 3D configurations (owner or admin)
+    match /configurations/{configId} {
+      allow get: if isValidId(configId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow create: if isValidId(configId) && isVerified() && isValidConfig(incoming());
+      allow update: if isValidId(configId) && isVerified() && isValidConfig(incoming()) && (existing().ownerId == request.auth.uid || isAdmin()) && incoming().ownerId == existing().ownerId;
+      allow delete: if isValidId(configId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+    }
+
+    // Orders (strictly owner or admin; PII isolated)
+    match /orders/{orderId} {
+      allow get: if isValidId(orderId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow create: if isValidId(orderId) && isVerified() && isValidOrder(incoming()) && incoming().status == 'pending_payment';
+      allow update: if isValidId(orderId) && isAdmin() && isValidOrder(incoming()) && incoming().ownerId == existing().ownerId;
+      allow delete: if isValidId(orderId) && isAdmin();
+    }
+
+    // Reviews (public read, owner create/delete)
+    match /reviews/{reviewId} {
+      allow get: if isValidId(reviewId);
+      allow list: if true;
+      allow create: if isValidId(reviewId) && isVerified() && isValidReview(incoming());
+      allow update: if isValidId(reviewId) && isVerified() && isValidReview(incoming()) && existing().ownerId == request.auth.uid && incoming().ownerId == existing().ownerId && incoming().diff(existing()).affectedKeys().hasOnly(['rating', 'comment']);
+      allow delete: if isValidId(reviewId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+    }
+
+    // AI Jewelry Studio design briefs (owner or admin)
+    match /designBriefs/{briefId} {
+      allow get: if isValidId(briefId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+      allow list: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow create: if isValidId(briefId) && isVerified() && isValidBrief(incoming());
+      allow update: if isValidId(briefId) && isVerified() && isValidBrief(incoming()) && (existing().ownerId == request.auth.uid || isAdmin()) && incoming().ownerId == existing().ownerId;
+      allow delete: if isValidId(briefId) && isSignedIn() && (existing().ownerId == request.auth.uid || isAdmin());
+    }
+
+    // Wishlists (owner only)
+    match /wishlists/{wishlistId} {
+      allow get: if isValidId(wishlistId) && isSignedIn() && existing().ownerId == request.auth.uid;
+      allow list: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+      allow create: if isValidId(wishlistId) && isVerified() && isValidWishlist(incoming());
+      allow delete: if isValidId(wishlistId) && isSignedIn() && existing().ownerId == request.auth.uid;
+    }
+
+    // Audit Logs (append-only admin)
+    match /auditLogs/{logId} {
+      allow get: if isValidId(logId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(logId) && isAdmin() && isValidAuditLog(incoming());
+      allow update, delete: if false;
+    }
+  }
+}

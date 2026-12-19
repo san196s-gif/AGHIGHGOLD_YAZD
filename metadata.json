@@ -1,0 +1,6 @@
+{
+  "name": "AGHIGH AI Jewelry Universe",
+  "description": "Contemporary Persian fine jewelry e-commerce & 3D PBR configurator platform with Gemini AI studio, multilingual RTL/LTR, Firebase Firestore persistence, and Google Workspace integration.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

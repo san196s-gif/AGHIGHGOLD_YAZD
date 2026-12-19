@@ -1,0 +1,111 @@
+{
+  "entities": {
+    "Product": {
+      "description": "Catalog jewelry product with metallurgy, finish, and pricing fields",
+      "properties": {
+        "sku": { "type": "string", "maxLength": 64 },
+        "name": { "type": "string", "maxLength": 160 },
+        "category": { "type": "string", "enum": ["bangles", "rings", "necklaces", "earrings", "collars"] },
+        "collectionId": { "type": "string", "maxLength": 64 },
+        "weightGrams": { "type": "number" },
+        "stock": { "type": "number" },
+        "status": { "type": "string", "enum": ["draft", "published", "archived"] }
+      },
+      "required": ["sku", "name", "category", "collectionId", "weightGrams", "stock", "status"]
+    },
+    "Collection": {
+      "description": "Curated jewelry collection",
+      "properties": {
+        "name": { "type": "string", "maxLength": 120 },
+        "slug": { "type": "string", "maxLength": 80 },
+        "status": { "type": "string", "enum": ["draft", "published", "archived"] }
+      },
+      "required": ["name", "slug", "status"]
+    },
+    "SavedConfiguration": {
+      "description": "User-saved 3D PBR configurator preset",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "productId": { "type": "string", "maxLength": 128 },
+        "purity": { "type": "string", "enum": ["18K", "21K", "22K", "PT950"] },
+        "color": { "type": "string", "enum": ["yellow", "rose", "white", "platinum"] },
+        "finish": { "type": "string", "enum": ["mirror", "satin", "brushed", "matte", "engraved", "hammered"] },
+        "gemstone": { "type": "string", "enum": ["diamond", "aghigh", "sapphire", "emerald", "onyx"] },
+        "computedPriceUsd": { "type": "number" }
+      },
+      "required": ["ownerId", "productId", "purity", "color", "finish", "gemstone", "computedPriceUsd"]
+    },
+    "Order": {
+      "description": "Order reservation awaiting external payment gateway",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "orderNumber": { "type": "string", "maxLength": 40 },
+        "status": { "type": "string", "enum": ["pending_payment", "confirmed", "crafting", "shipped", "cancelled"] },
+        "currency": { "type": "string", "enum": ["USD", "EUR", "AED"] },
+        "totalAmount": { "type": "number" },
+        "paymentMode": { "type": "string", "enum": ["awaiting_gateway", "sandbox_pending"] }
+      },
+      "required": ["ownerId", "orderNumber", "status", "currency", "totalAmount", "paymentMode"]
+    },
+    "Review": {
+      "description": "Verified client product review",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "productId": { "type": "string", "maxLength": 128 },
+        "rating": { "type": "number" },
+        "comment": { "type": "string", "maxLength": 1200 },
+        "authorName": { "type": "string", "maxLength": 100 }
+      },
+      "required": ["ownerId", "productId", "rating", "comment", "authorName"]
+    },
+    "DesignBrief": {
+      "description": "AI-assisted bespoke jewelry concept brief (not CAD)",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "title": { "type": "string", "maxLength": 160 },
+        "prompt": { "type": "string", "maxLength": 2000 },
+        "summary": { "type": "string", "maxLength": 8000 },
+        "assetStage": { "type": "string", "enum": ["ai_concept_brief", "3d_visualization", "cad_review_required"] }
+      },
+      "required": ["ownerId", "title", "prompt", "summary", "assetStage"]
+    },
+    "WishlistItem": {
+      "description": "User saved product bookmark",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "productId": { "type": "string", "maxLength": 128 }
+      },
+      "required": ["ownerId", "productId"]
+    },
+    "GoldRateSetting": {
+      "description": "Admin-managed reference 24K gold rate and FX settings",
+      "properties": {
+        "usdPerGram24k": { "type": "number" },
+        "sourceLabel": { "type": "string", "maxLength": 120 }
+      },
+      "required": ["usdPerGram24k", "sourceLabel"]
+    },
+    "AuditLog": {
+      "description": "Append-only admin action record",
+      "properties": {
+        "actorUid": { "type": "string" },
+        "action": { "type": "string", "maxLength": 120 },
+        "detail": { "type": "string", "maxLength": 500 }
+      },
+      "required": ["actorUid", "action", "detail"]
+    }
+  },
+  "firestore": {
+    "/test/connection": { "schema": "SystemHealth", "description": "Read-only connection probe" },
+    "/admins/{adminUid}": { "schema": "AdminRole", "description": "Authorized admin UID registry" },
+    "/products/{productId}": { "schema": "Product", "description": "Catalog items" },
+    "/collections/{collectionId}": { "schema": "Collection", "description": "Catalog collections" },
+    "/settings/{settingId}": { "schema": "GoldRateSetting", "description": "Reference rates & config" },
+    "/configurations/{configId}": { "schema": "SavedConfiguration", "description": "Saved 3D configurator presets" },
+    "/orders/{orderId}": { "schema": "Order", "description": "Order reservations" },
+    "/reviews/{reviewId}": { "schema": "Review", "description": "Product reviews" },
+    "/designBriefs/{briefId}": { "schema": "DesignBrief", "description": "Saved AI concept briefs" },
+    "/wishlists/{wishlistId}": { "schema": "WishlistItem", "description": "Client wishlists" },
+    "/auditLogs/{logId}": { "schema": "AuditLog", "description": "Append-only admin audit log" }
+  }
+}
